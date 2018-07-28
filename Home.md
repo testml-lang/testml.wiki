@@ -2,4 +2,4 @@ Welcome to the TestML wiki!
 
 See:
 
-* [[shipping-perl-modules-with-testml-tests]]
+* [[publishing-cpan-modules-with-testml-tests]]
