@@ -16,8 +16,8 @@ TestML would only be put on CPAN as a convenience to Perl programmers.
 
 Since TestML is not on CPAN it seems impossible to use it for tests for CPAN modules. How would people run the tests?
 
-Dist::Zilla::Plugin::TestMLIncluder is the secret. It precompiles your module's TestML tests and includes everything needed to run them into your dists.
+Dist::Zilla::Plugin::TestMLIncluder is the secret. It precompiles your module's TestML tests and includes everything needed to run them into your dists. It even does Windows!
 
-It even does Windows!
+This implies that TestML is not a prerequisite of your module. How could it be? It's not on CPAN, remember?
 
 See http://matrix.cpantesters.org/?dist=Pegex+0.70 for a current example of a CPAN module using lots of TestML tests and passing everywhere (384 PASS / 0 FAIL as I write this) on cpantesters.
